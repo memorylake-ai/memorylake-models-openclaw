@@ -1,0 +1,9 @@
+{
+  "id": "memorylake",
+  "providers": ["memorylake"],
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  }
+}
